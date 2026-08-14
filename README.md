@@ -1,0 +1,153 @@
+# Foreglow Theme for Visual Studio Code
+
+A twilight-inspired theme for Visual Studio Code.
+
+## Variants
+
+- **Foreglow Theme:** Dark theme
+- **Afterglow Theme:** Light theme
+- **Alpenglow Theme:** Rubescent theme
+- **Airglow Theme:** Auroral theme
+
+## Installation
+
+### From Marketplace
+
+Search for **Foreglow Theme** in the VS Code Extensions Marketplace.
+
+### Manual Install
+
+```bash
+cd ~/.vscode/extensions
+git clone https://github.com/Foreglow/visual-studio-code.git
+code --install-extension foreglow-theme.theme-foreglow
+```
+
+## Usage
+
+Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`) and select:
+
+- **Foreglow Theme**
+- **Afterglow Theme**
+- **Alpenglow Theme**
+- **Airglow Theme**
+
+Or add to your `settings.json`:
+
+```json
+{
+  "workbench.colorTheme": "Foreglow Theme"
+}
+```
+
+## Glow Effect
+
+VS Code doesn't natively support text effects, and as a result the glow is experimental. It's likely to be buggy and, whilst it looks futuristic, it isn't intended for extended use. To enable the glow, the extension has to modify the internal files of VS Code, so use with caution. Should something go wrong, you can disable the glow by running **Foreglow: Toggle Glow** again from the Command Palette. If for any reason you can't open VS Code, you can fix the issue with a fresh install.
+
+### Enable the Glow
+
+Firstly, if you are a Windows user, you may need to run VS Code with administrator privileges. For Linux and Mac users, Code must not be installed in a read-only location and you must have write permissions.
+
+To activate the glow, open the Command Palette with `Ctrl + Shift + P` or `Shift + ⌘ + P` and choose **Foreglow: Toggle Glow**. It will prompt you to restart, and when you do the lights should be on.
+
+Because enabling the glow modifies core files, VS Code will interpret this as the core being 'corrupted' and you may see an error message on restarting your editor. You can safely dismiss this message, or remove it entirely with the [Fix VSCode Checksums](https://marketplace.visualstudio.com/items?itemName=lehni.vscode-fix-checksums) extension.
+
+Upon installation of 'Fix VSCode Checksums', open the command palette and execute `Fix Checksums: Apply`. You will need to completely restart VS Code after execution; reopening without fully exiting might not be enough.
+
+Every time you update VS Code, you will need to repeat this step to re-enable the glow.
+
+### Disable the Glow
+
+To disable the glow, open the Command Palette with `Ctrl + Shift + P` or `Shift + ⌘ + P` and choose **Foreglow: Toggle Glow**.
+
+### Settings
+
+| Setting | Type | Default | Description |
+|---------|------|---------|-------------|
+| `foreglow.disableGlow` | boolean | `false` | Disable the glow effect entirely |
+| `foreglow.brightness` | number | `0.45` | Glow opacity, from `0.0` (transparent) to `1.0` (bright) |
+
+### Notes
+
+- Glow is **theme-aware** and automatically matches the active Foreglow variant. Do not mix glow stylesheets between themes.
+- Enabling or disabling glow modifies VS Code's internal workbench files and requires a **restart** to take effect.
+- You may see a corruption or unsupported warning after enabling; this is expected and can be dismissed.
+- Every VS Code update will require re-enabling glow.
+
+## Color Palettes
+
+### Foreglow (Dark)
+
+| Token | Hex | Usage |
+|-------|-----|-------|
+| Background | `#161221` | Main background |
+| Current Line | `#281F3D` | Line highlight |
+| Selection | `#3D2556` | Text selection |
+| Foreground | `#E8E3F2` | Default text |
+| Comment | `#736699` | Comments |
+| Keyword | `#CB81E4` | Keywords |
+| String | `#ED9F82` | Strings |
+| Function | `#EC93BF` | Functions |
+| Number | `#EFBF6C` | Numbers |
+| Type | `#75C6D7` | Classes, types |
+| Variable | `#C7BCE6` | Variables |
+| Accent | `#F471C8` | Cursor, accent |
+
+### Afterglow (Light)
+
+| Token | Hex | Usage |
+|-------|-----|-------|
+| Background | `#F4EEE1` | Main background |
+| Current Line | `#E6D6C1` | Line highlight |
+| Selection | `#DFC2AA` | Text selection |
+| Foreground | `#24163B` | Default text |
+| Comment | `#7A6F9B` | Comments |
+| Keyword | `#8930A6` | Keywords |
+| String | `#B64820` | Strings |
+| Function | `#AE296B` | Functions |
+| Number | `#955F0F` | Numbers |
+| Type | `#1D7187` | Classes, types |
+| Variable | `#4D3781` | Variables |
+| Accent | `#C3228E` | Cursor, accent |
+
+### Alpenglow (Rubescent)
+
+| Token | Hex | Usage |
+|-------|-----|-------|
+| Background | `#1A0505` | Main background |
+| Current Line | `#3D1212` | Line highlight |
+| Selection | `#5A1E1E` | Text selection |
+| Foreground | `#F5E6DC` | Default text |
+| Comment | `#8B6B6B` | Comments |
+| Keyword | `#FF6B8A` | Keywords |
+| String | `#FF9F6C` | Strings |
+| Function | `#FFB3C6` | Functions |
+| Number | `#FF7E67` | Numbers |
+| Type | `#E85D75` | Classes, types |
+| Variable | `#FFA07A` | Variables |
+| Accent | `#FF6B9D` | Cursor, accent |
+
+### Airglow (Auroral)
+
+| Token | Hex | Usage |
+|-------|-----|-------|
+| Background | `#0A1A1F` | Main background |
+| Current Line | `#0F2024` | Line highlight |
+| Selection | `#162E34` | Text selection |
+| Foreground | `#E0F0F5` | Default text |
+| Comment | `#5A8A90` | Comments |
+| Keyword | `#2EE8C8` | Keywords |
+| String | `#7DD8A8` | Strings |
+| Function | `#C8A0E8` | Functions |
+| Number | `#D4B870` | Numbers |
+| Type | `#4AA8D0` | Classes, types |
+| Variable | `#8BC4D4` | Variables |
+| Accent | `#2EE8C8` | Cursor, accent |
+
+## Screenshot
+
+Coming soon.
+
+## License
+
+MIT © [Foreglow](https://github.com/Foreglow)

@@ -1,0 +1,78 @@
+{
+  "name": "foreglow",
+  "version": "1.0.3",
+  "displayName": "Foreglow Theme Pack",
+  "description": "Theme pack for Visual Studio Code (includes Foreglow, Afterglow, Alpenglow, and Airglow with optional glow effects)",
+  "publisher": "foreglow",
+  "engines": {
+    "vscode": "^1.13.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCommand:foreglow.toggleGlow"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Foreglow",
+        "path": "./theme/foreglow.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Afterglow",
+        "path": "./theme/afterglow.json",
+        "uiTheme": "vs"
+      },
+      {
+        "label": "Alpenglow",
+        "path": "./theme/alpenglow.json",
+        "uiTheme": "vs-dark"
+      },
+      {
+        "label": "Airglow",
+        "path": "./theme/airglow.json",
+        "uiTheme": "vs-dark"
+      }
+    ],
+    "commands": [
+      {
+        "command": "foreglow.toggleGlow",
+        "title": "Foreglow: Toggle Glow"
+      }
+    ],
+    "configuration": {
+      "title": "Foreglow",
+      "properties": {
+        "foreglow.brightness": {
+          "type": "number",
+          "default": 0.45,
+          "description": "Set the brightness value for the glow effect. 0.0 is fully transparent and 1.0 is fully bright"
+        },
+        "foreglow.disableGlow": {
+          "type": "boolean",
+          "default": false,
+          "description": "Disable the glow effect"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "node ./scripts/build.js",
+    "lint": "node ./scripts/lint.js",
+    "package": "vsce package -o ./bin/foreglow.vsix"
+  },
+  "devDependencies": {
+    "js-yaml": "^4.3.1",
+    "prettier": "^3.0.0",
+    "tinycolor2": "^1.6.0",
+    "vsce": "^2.15.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Foreglow/visual-studio-code"
+  },
+  "license": "MIT"
+}

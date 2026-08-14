@@ -1,0 +1,66 @@
+/* Foreglow Glow Effect */
+/* Apply with a custom CSS extension */
+
+.monaco-editor .view-lines {
+  text-shadow: 0 0 2px rgba(203, 129, 228, 0.3), 0 0 4px rgba(203, 129, 228, 0.2);
+}
+
+.monaco-editor .mtk1 {
+  text-shadow: 0 0 2px rgba(203, 129, 228, 0.4), 0 0 6px rgba(203, 129, 228, 0.2);
+}
+
+.monaco-editor .mtk2 {
+  text-shadow: 0 0 2px rgba(236, 147, 191, 0.4), 0 0 6px rgba(236, 147, 191, 0.2);
+}
+
+.monaco-editor .mtk3 {
+  text-shadow: 0 0 2px rgba(237, 159, 130, 0.4), 0 0 6px rgba(237, 159, 130, 0.2);
+}
+
+.monaco-editor .mtk4 {
+  text-shadow: 0 0 2px rgba(239, 191, 108, 0.4), 0 0 6px rgba(239, 191, 108, 0.2);
+}
+
+.monaco-editor .mtk5 {
+  text-shadow: 0 0 2px rgba(117, 198, 215, 0.4), 0 0 6px rgba(117, 198, 215, 0.2);
+}
+
+.monaco-editor .mtk6 {
+  text-shadow: 0 0 2px rgba(199, 188, 230, 0.4), 0 0 6px rgba(199, 188, 230, 0.2);
+}
+
+.monaco-editor .mtk7 {
+  text-shadow: 0 0 2px rgba(160, 133, 173, 0.4), 0 0 6px rgba(160, 133, 173, 0.2);
+}
+
+.monaco-editor .mtk8 {
+  text-shadow: 0 0 2px rgba(228, 103, 114, 0.4), 0 0 6px rgba(228, 103, 114, 0.2);
+}
+
+.monaco-editor .mtk9 {
+  text-shadow: 0 0 2px rgba(242, 166, 90, 0.4), 0 0 6px rgba(242, 166, 90, 0.2);
+}
+
+.monaco-editor .mtk10 {
+  text-shadow: 0 0 2px rgba(107, 199, 168, 0.4), 0 0 6px rgba(107, 199, 168, 0.2);
+}
+
+.monaco-editor .mtk11 {
+  text-shadow: 0 0 2px rgba(244, 113, 200, 0.5), 0 0 8px rgba(244, 113, 200, 0.3);
+}
+
+.monaco-editor .cursor {
+  text-shadow: 0 0 4px rgba(244, 113, 200, 0.6), 0 0 8px rgba(244, 113, 200, 0.4);
+}
+
+.monaco-editor .selection {
+  box-shadow: 0 0 8px rgba(203, 129, 228, 0.3);
+}
+
+.monaco-editor .findMatch {
+  box-shadow: 0 0 6px rgba(244, 113, 200, 0.4);
+}
+
+.monaco-editor .currentFindMatch {
+  box-shadow: 0 0 8px rgba(244, 113, 200, 0.6);
+}

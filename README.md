@@ -40,9 +40,9 @@ Or add to your `settings.json`:
 }
 ```
 
-## Glow Effect
+## Glow Effect and Starfield Background
 
-VS Code doesn't natively support text effects, and as a result the glow is experimental. It's likely to be buggy and, whilst it looks futuristic, it isn't intended for extended use. To enable the glow, the extension has to modify the internal files of VS Code, so use with caution. Should something go wrong, you can disable the glow by running **Foreglow: Toggle Glow** again from the Command Palette. If for any reason you can't open VS Code, you can fix the issue with a fresh install.
+VS Code doesn't natively support text effects, and as a result the glow is experimental. It's likely to be buggy and, whilst it looks futuristic, it isn't intended for extended use. To enable the glow, the extension has to modify the internal files of VS Code, so use with caution. Should something go wrong, you can disable the glow or starfield by running **Foreglow: Toggle Glow** or **Foreglow: Toggle Starfield** again from the Command Palette. If for any reason you can't open VS Code, you can fix the issue with a fresh install.
 
 ### Enable the Glow
 
@@ -59,6 +59,14 @@ Every time you update VS Code, you will need to repeat this step to re-enable th
 ### Disable the Glow
 
 To disable the glow, open the Command Palette with `Ctrl + Shift + P` or `Shift + ⌘ + P` and choose **Foreglow: Toggle Glow**.
+
+### Enable the Starfield
+
+To activate the starfield background, open the Command Palette with `Ctrl + Shift + P` or `Shift + ⌘ + P` and choose **Foreglow: Toggle Starfield**. It will prompt you to restart, and when you do the animated starfield background should be visible.
+
+### Disable the Starfield
+
+To disable the animated starfield background, open the Command Palette with `Ctrl + Shift + P` or `Shift + ⌘ + P` and choose **Foreglow: Toggle Starfield**.
 
 ### Settings
 

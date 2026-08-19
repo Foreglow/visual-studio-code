@@ -78,10 +78,10 @@
     "statusBar.noFolderBackground": "#FF6B8A",
     "statusBar.border": "#4D1818",
     "statusBarItem.activeBackground": "#3D1212",
-    "statusBarItem.hoverBackground": "#3D1212",
+    "statusBarItem.hoverBackground": "#D94A6A",
     "statusBarItem.remoteBackground": "#3D1212",
     "statusBarItem.prominentBackground": "#2D0A0A",
-    "statusBarItem.prominentHoverBackground": "#2D0A0A",
+    "statusBarItem.prominentHoverBackground": "#D94A6A",
     "titleBar.activeBackground": "#2D0A0A",
     "titleBar.activeForeground": "#F5E6DC",
     "titleBar.inactiveBackground": "#1A0505",
@@ -288,11 +288,7 @@
       }
     },
     {
-      "scope": [
-        "constant",
-        "variable.language",
-        "variable.other.constant"
-      ],
+      "scope": ["constant", "variable.language", "variable.other.constant"],
       "settings": {
         "foreground": "#FFA07A"
       }
@@ -314,12 +310,7 @@
       }
     },
     {
-      "scope": [
-        "constant.numeric",
-        "number",
-        "hex",
-        "binary"
-      ],
+      "scope": ["constant.numeric", "number", "hex", "binary"],
       "settings": {
         "foreground": "#FF7E67",
         "fontStyle": "bold"
@@ -397,53 +388,34 @@
       }
     },
     {
-      "scope": [
-        "entity.name.tag",
-        "meta.tag",
-        "markup.heading",
-        "markup.raw"
-      ],
+      "scope": ["entity.name.tag", "meta.tag", "markup.heading", "markup.raw"],
       "settings": {
         "foreground": "#FF6B8A",
         "fontStyle": "bold"
       }
     },
     {
-      "scope": [
-        "constant.character",
-        "constant.character.escape"
-      ],
+      "scope": ["constant.character", "constant.character.escape"],
       "settings": {
         "foreground": "#FF9F6C",
         "fontStyle": "italic"
       }
     },
     {
-      "scope": [
-        "invalid",
-        "invalid.illegal",
-        "invalid.deprecated"
-      ],
+      "scope": ["invalid", "invalid.illegal", "invalid.deprecated"],
       "settings": {
         "foreground": "#FF4444",
         "fontStyle": "italic"
       }
     },
     {
-      "scope": [
-        "meta.diff.header",
-        "punctuation.definition.diff"
-      ],
+      "scope": ["meta.diff.header", "punctuation.definition.diff"],
       "settings": {
         "foreground": "#E85D75"
       }
     },
     {
-      "scope": [
-        "markup.inserted",
-        "markup.deleted",
-        "markup.changed"
-      ],
+      "scope": ["markup.inserted", "markup.deleted", "markup.changed"],
       "settings": {
         "foreground": "#F5E6DC"
       }

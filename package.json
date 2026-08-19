@@ -1,8 +1,9 @@
 {
   "name": "foreglow",
-  "version": "1.0.3",
+  "version": "1.0.6",
   "displayName": "Foreglow Theme Pack",
   "description": "Theme pack for Visual Studio Code (includes Foreglow, Afterglow, Alpenglow, and Airglow with optional glow effects)",
+  "icon": "icon.png",
   "publisher": "foreglow",
   "engines": {
     "vscode": "^1.13.0"
@@ -12,7 +13,9 @@
   ],
   "main": "./src/extension.js",
   "activationEvents": [
-    "onCommand:foreglow.toggleGlow"
+    "onCommand:foreglow.toggleGlow",
+    "onCommand:foreglow.toggleStarfield",
+    "onStartupFinished"
   ],
   "contributes": {
     "themes": [
@@ -41,6 +44,14 @@
       {
         "command": "foreglow.toggleGlow",
         "title": "Foreglow: Toggle Glow"
+      },
+      {
+        "command": "foreglow.toggleStarfield",
+        "title": "Foreglow: Toggle Starfield"
+      },
+      {
+        "command": "foreglow.toggleStatusBarText",
+        "title": "Foreglow: Toggle Status Bar Text"
       }
     ],
     "configuration": {
@@ -55,6 +66,21 @@
           "type": "boolean",
           "default": false,
           "description": "Disable the glow effect"
+        },
+        "foreglow.disableStarfield": {
+          "type": "boolean",
+          "default": false,
+          "description": "Disable the animated ASCII starfield background"
+        },
+        "foreglow.starfieldOpacity": {
+          "type": "number",
+          "default": 0.5,
+          "description": "Set the opacity of the animated ASCII starfield. 0.0 is fully transparent and 1.0 is fully bright"
+        },
+        "foreglow.statusBarText": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show Foreglow status bar text when a Foreglow theme is active"
         }
       }
     }

@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foreglow Starfield Preview</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: #161221;
+        overflow: hidden;
+        font-family: monospace;
+        transition: background 0.3s;
+      }
+      body.light {
+        background: #f4eee1;
+      }
+      canvas {
+        display: block;
+      }
+      .controls {
+        position: fixed;
+        bottom: 20px;
+        left: 20px;
+        z-index: 10;
+        display: flex;
+        gap: 10px;
+      }
+      button {
+        background: #322c44;
+        color: #e8e3f2;
+        border: 1px solid #736699;
+        padding: 6px 12px;
+        font-family: monospace;
+        font-size: 12px;
+        cursor: pointer;
+        border-radius: 4px;
+      }
+      button:hover {
+        background: #3d2556;
+      }
+      body.light button {
+        background: #dfc2aa;
+        color: #24163b;
+        border-color: #574979;
+      }
+      body.light button:hover {
+        background: #e6d6c1;
+      }
+      .info {
+        position: fixed;
+        bottom: 60px;
+        left: 20px;
+        color: #736699;
+        font-size: 12px;
+        pointer-events: none;
+        z-index: 10;
+      }
+      body.light .info {
+        color: #574979;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="starfield"></canvas>
+    <div class="info">
+      Foreglow Starfield Preview — animated ASCII starfield
+    </div>
+    <div class="controls">
+      <button id="toggleTheme">Toggle Light/Dark</button>
+    </div>
+
+    <script>
+      const config = {
+        cellSize: 14,
+        starOpacity: 0.5,
+        dotChar: ".",
+        starChar: "*",
+        hollowChar: "o",
+        starColor: "#ffffff",
+      };
+
+      const canvas = document.getElementById("starfield");
+      const ctx = canvas.getContext("2d");
+      let stars = [];
+      let width, height;
+
+      function createStar(cx, cy) {
+        const rand = Math.random();
+        let char;
+        if (rand < 0.6) char = config.dotChar;
+        else if (rand < 0.9) char = config.starChar;
+        else char = config.hollowChar;
+
+        return {
+          x: cx + (Math.random() - 0.5) * 4,
+          y: cy + (Math.random() - 0.5) * 4,
+          char: char,
+          baseOpacity: 0.15 + Math.random() * 0.55,
+          twinkleSpeed: 0.4 + Math.random() * 2.8,
+          phase: Math.random() * Math.PI * 2,
+          size: 10 + Math.floor(Math.random() * 5),
+        };
+      }
+
+      function generateStars() {
+        stars = [];
+        const cols = Math.ceil(width / config.cellSize);
+        const rows = Math.ceil(height / config.cellSize);
+
+        for (let i = 0; i < cols; i++) {
+          for (let j = 0; j < rows; j++) {
+            const cx = i * config.cellSize + config.cellSize / 2;
+            const cy = j * config.cellSize + config.cellSize / 2;
+
+            const noise =
+              Math.sin(i * 0.25 + j * 0.15) *
+              Math.cos(j * 0.25 - i * 0.1) *
+              0.08;
+            const density = 0.13 + noise;
+
+            if (Math.random() < Math.max(0.02, density)) {
+              stars.push(createStar(cx, cy));
+            }
+          }
+        }
+      }
+
+      function resize() {
+        width = window.innerWidth;
+        height = window.innerHeight;
+        canvas.width = width;
+        canvas.height = height;
+        generateStars();
+      }
+
+      function animate(timestamp) {
+        ctx.clearRect(0, 0, width, height);
+        ctx.textBaseline = "middle";
+        ctx.textAlign = "center";
+
+        const time = timestamp / 1000;
+        const len = stars.length;
+
+        for (let i = 0; i < len; i++) {
+          const star = stars[i];
+          const twinkle =
+            0.5 + 0.5 * Math.sin(time * star.twinkleSpeed + star.phase);
+          const opacity = Math.max(
+            0.02,
+            Math.min(1, star.baseOpacity * (0.4 + twinkle * 0.6)),
+          );
+
+          ctx.globalAlpha = opacity;
+          ctx.fillStyle = config.starColor;
+          ctx.font = star.size + "px monospace";
+          ctx.fillText(star.char, star.x, star.y);
+        }
+
+        ctx.globalAlpha = 1;
+        requestAnimationFrame(animate);
+      }
+
+      document
+        .getElementById("toggleTheme")
+        .addEventListener("click", function () {
+          document.body.classList.toggle("light");
+          if (document.body.classList.contains("light")) {
+            config.starColor = "#24163B";
+          } else {
+            config.starColor = "#ffffff";
+          }
+        });
+
+      window.addEventListener("resize", resize);
+      resize();
+      requestAnimationFrame(animate);
+    </script>
+  </body>
+</html>

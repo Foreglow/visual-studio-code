@@ -1,4 +1,4 @@
-<p align="center"><img width="320" alt="foreglow-logo" src="https://github.com/user-attachments/assets/a54992d1-a0c2-4ac0-8bfc-f54da8f3e4a1" /></p>
+<p align="center"><img width="320" alt="foreglow-logo" src="https://github.com/user-attachments/assets/5b0f629b-9800-4c97-b23b-fa3f22681ea4" /></p>
 
 <h3 align="center">Foreglow Theme for <a href="https://code.visualstudio.com/">Visual Studio Code</a></h3>
 

@@ -1,19 +1,38 @@
-# Foreglow Theme for Visual Studio Code
+# Foreglow Theme for [Visual Studio Code](https://code.visualstudio.com/)
 
-A twilight-inspired theme for Visual Studio Code.
+<p align="center"><img width="640" alt="foreglow-pack" src="https://github.com/user-attachments/assets/3438e79c-0583-4973-9498-2fd4239e20e6" /></p>
 
-## Variants
+## Previews
 
-- **Foreglow Theme:** Dark (Dawn) theme
-- **Afterglow Theme:** Light (Dusk) theme
-- **Alpenglow Theme:** Rubescent theme
-- **Airglow Theme:** Auroral theme
+<details>
+  <summary>🌃 Foreglow</summary>
+  <img width="615" height="443" alt="foreglow" src="https://github.com/user-attachments/assets/2bccd615-2059-4bf5-a5ff-94844c21b5d8" />
+</details>
+
+<details>
+  <summary>🌇 Afterglow</summary>
+  <img width="615" height="443" alt="afterglow" src="https://github.com/user-attachments/assets/235d298d-0fd2-4913-b0f8-98a10f710d28" />
+</details>
+
+<details>
+  <summary>🌉 Alpenglow</summary>
+  <img width="615" height="443" alt="alpenglow" src="https://github.com/user-attachments/assets/b2d2b45b-d66e-46bc-b313-2153e4222f05" />
+</details>
+
+<details>
+  <summary>🌌 Airglow</summary>
+  <img width="615" height="443" alt="airglow" src="https://github.com/user-attachments/assets/072d45ca-f2a2-4e6a-9f3a-f2b04c957aad" />
+</details>
+
+A twilight-inspired theme for Visual Studio Code, with four variants:
+**Foreglow** (dark-dawn), **Afterglow** (light-dusk), **Alpenglow**
+(rubescent), and **Airglow** (auroral).
 
 ## Installation
 
 ### From Marketplace
 
-Search for **Foreglow Theme** in the VS Code Extensions Marketplace.
+Search for [**Foreglow Theme**](https://marketplace.visualstudio.com/items?itemName=Foreglow.foreglow) in the VS Code Extensions Marketplace.
 
 ### Manual Install
 
@@ -151,10 +170,6 @@ To disable the animated starfield background, open the Command Palette with `Ctr
 | Type | `#4AA8D0` | Classes, types |
 | Variable | `#8BC4D4` | Variables |
 | Accent | `#2EE8C8` | Cursor, accent |
-
-## Screenshot
-
-Coming soon.
 
 ## License
 

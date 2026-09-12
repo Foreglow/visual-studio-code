@@ -4,8 +4,8 @@ A twilight-inspired theme for Visual Studio Code.
 
 ## Variants
 
-- **Foreglow Theme:** Dark theme
-- **Afterglow Theme:** Light theme
+- **Foreglow Theme:** Dark (Dawn) theme
+- **Afterglow Theme:** Light (Dusk) theme
 - **Alpenglow Theme:** Rubescent theme
 - **Airglow Theme:** Auroral theme
 

@@ -1,6 +1,6 @@
 {
   "name": "foreglow",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "displayName": "Foreglow Theme Pack",
   "description": "Theme pack for Visual Studio Code (includes Foreglow, Afterglow, Alpenglow, and Airglow with optional glow effects)",
   "icon": "icon.png",

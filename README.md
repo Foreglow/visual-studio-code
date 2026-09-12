@@ -1,4 +1,13 @@
-# Foreglow Theme for [Visual Studio Code](https://code.visualstudio.com/)
+<p align="center"><img width="320" alt="foreglow-logo" src="https://github.com/user-attachments/assets/a54992d1-a0c2-4ac0-8bfc-f54da8f3e4a1" /></p>
+
+<h3 align="center">Foreglow Theme for <a href="https://code.visualstudio.com/">Visual Studio Code</a></h3>
+
+<p align="center">
+  <a href="https://github.com/Foreglow/visual-studio-code/stargazers"><img src="https://img.shields.io/github/stars/Foreglow/visual-studio-code?style=for-the-badge&labelColor=313244&color=CB81E4" alt="Stars" /></a>
+  <a href="https://github.com/Foreglow/visual-studio-code/issues"><img src="https://img.shields.io/github/issues/Foreglow/visual-studio-code?style=for-the-badge&labelColor=313244&color=8930A6" alt="Issues" /></a>
+  <a href="https://github.com/Foreglow/visual-studio-code/graphs/contributors"><img src="https://img.shields.io/github/contributors/Foreglow/visual-studio-code?style=for-the-badge&labelColor=313244&color=FF6B8A" alt="Contributors" /></a>
+  <a href="https://github.com/Foreglow/visual-studio-code/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Foreglow/visual-studio-code?style=for-the-badge&labelColor=313244&color=2EE8C8" alt="License" /></a>
+</p>
 
 <p align="center"><img width="640" alt="foreglow-pack" src="https://github.com/user-attachments/assets/3438e79c-0583-4973-9498-2fd4239e20e6" /></p>
 
